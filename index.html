@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>محامص وبن شعبان</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen flex flex-col bg-gradient-to-b from-yellow-50 to-white text-gray-800">
+  <!-- Header -->
+  <header class="bg-red-600 text-white p-4 shadow-lg sticky top-0 z-50">
+    <div class="container mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-extrabold tracking-wide">محامص وبن شعبان</h1>
+      <nav class="space-x-4 hidden md:flex">
+        <a href="#home" class="hover:text-yellow-300 transition">الرئيسية</a>
+        <a href="#services" class="hover:text-yellow-300 transition">الخدمات</a>
+        <a href="#about" class="hover:text-yellow-300 transition">من نحن</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-grow">
+    <!-- Home Section -->
+    <section id="home" class="container mx-auto p-10 text-center">
+      <h2 class="text-3xl font-bold mb-4 text-gray-900">أهلاً بكم في محامص وبن شعبان</h2>
+      <p class="text-lg text-gray-600 mb-6">أفضل أنواع القهوة والمكسرات في عجلون - عبين</p>
+      <div class="flex justify-center">
+        <img
+          src="https://cdn-icons-png.flaticon.com/512/2935/2935410.png"
+          alt="Coffee Icon"
+          class="w-24 h-24"
+        />
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="container mx-auto p-10 bg-white/70 rounded-2xl shadow-md mb-10">
+      <h2 class="text-2xl font-bold mb-6 text-center text-red-600">خدماتنا ومنتجاتنا</h2>
+
+      <!-- Coffee -->
+      <div class="mb-10">
+        <h3 class="text-xl font-semibold mb-4 text-gray-800">☕ القهوة</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="bg-yellow-500 text-white rounded-2xl shadow-lg p-6 text-center font-bold hover:scale-105 transition">قهوة البرازيلي</div>
+          <div class="bg-yellow-500 text-white rounded-2xl shadow-lg p-6 text-center font-bold hover:scale-105 transition">قهوة شعبان</div>
+        </div>
+      </div>
+
+      <!-- Nuts -->
+      <div>
+        <h3 class="text-xl font-semibold mb-4 text-gray-800">🥜 المكسرات</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="bg-yellow-500 text-white rounded-2xl shadow-lg p-6 text-center font-bold hover:scale-105 transition">بزر دوار الشمس</div>
+          <div class="bg-yellow-500 text-white rounded-2xl shadow-lg p-6 text-center font-bold hover:scale-105 transition">البزر الإيراني</div>
+          <div class="bg-yellow-500 text-white rounded-2xl shadow-lg p-6 text-center font-bold hover:scale-105 transition">كاجو</div>
+          <div class="bg-yellow-500 text-white rounded-2xl shadow-lg p-6 text-center font-bold hover:scale-105 transition">المخلوطة</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="container mx-auto p-10 text-center">
+      <h2 class="text-2xl font-bold mb-4 text-gray-900">من نحن</h2>
+      <p class="text-lg max-w-2xl mx-auto text-gray-700 leading-relaxed">
+        نحن في محامص وبن شعبان نقدم أجود أنواع القهوة والمكسرات لزبائننا الكرام منذ سنوات.
+        <br />
+        📍 موقعنا: عجلون - عبين
+        <br />
+        ☎️ للتواصل: 0777307560
+      </p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-100 text-center p-6 mt-10 border-t shadow-inner">
+    <p class="text-sm text-gray-600">© 2025 محامص وبن شعبان - جميع الحقوق محفوظة</p>
+  </footer>
+</body>
+</html>
